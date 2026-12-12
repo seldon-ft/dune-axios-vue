@@ -10,7 +10,7 @@ import Footer from '@/components/Footer.vue'
     <main>
         <div class="main">
             <Header></Header>
-            <div class="bg-gray-100">James Bond</div>
+            <div class="bg-seldon font-display text-paper">DUNE</div>
             <Footer></Footer>
         </div>
     </main>
