@@ -3,6 +3,12 @@
 import Header from '@/components/Header.vue'
 import Footer from '@/components/Footer.vue'
 
+import.meta.env.VITE_API_URL
+
+const james = import.meta.env.VITE_API_URL
+
+console.log(james)
+
 
 </script>
 
@@ -13,8 +19,8 @@ import Footer from '@/components/Footer.vue'
             
 
             <section>
-                <div class="flex flex-col justify-center h-screen w-screen bg-seldon">
-                    <h1 class="font-dune text-violet items-center text-center font-medium">DUNE</h1>
+                <div class="flex flex-col h-screen w-screen bg-seldon">
+                    <h1 class="font-dune text-violet text-center font-medium pt-5">DUNE</h1>
                 </div>
             </section>
 

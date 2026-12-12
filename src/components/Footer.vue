@@ -1,7 +1,7 @@
 <template>
     <header>
-        <div class="footer">
-            <h1>This is my footer</h1>
+        <div class="flex flex-col w-screen bg-seldon">
+            <h1 class="font-dune text-violet text-center font-medium">FOOTER</h1>
         </div>
     </header>
 </template>
