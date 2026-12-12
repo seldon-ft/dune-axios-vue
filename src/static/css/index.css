@@ -4,11 +4,12 @@
     --color-seldon : #12142A;
     --color-violet : #8f8cf8;
     --color-paper : #f6f6f3;
-    --font-dune: 'Dune_font';
+    --font-dune: 'dune_font';
+    --font-jetbrains : 'seldon-font'
 }
 
 @font-face {
-  font-family: 'Dune_font';
+  font-family: 'dune_font';
   font-style: normal;
   font-display: swap;
   src: url("../fonts/Dune_Rise.ttf") format('truetype');
@@ -18,5 +19,5 @@
   font-family: 'seldon_font';
   font-style: normal;
   font-display: swap;
-  src: url("../fonts/Dune_Rise.ttf") format('truetype');
+  src: url("../fonts/JetBrainsMono-Regular.ttf") format('truetype');
 }

@@ -13,8 +13,8 @@ import Footer from '@/components/Footer.vue'
             
 
             <section>
-                <div class="flex flex-col">
-                    <h1></h1>
+                <div class="flex flex-col justify-center h-screen w-screen bg-seldon">
+                    <h1 class="font-dune text-violet items-center text-center font-medium">DUNE</h1>
                 </div>
             </section>
 
