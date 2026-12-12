@@ -9,8 +9,8 @@ import tailwindcss from '@tailwindcss/vite'
 export default defineConfig({
   plugins: [
     vue(),
+    tailwindcss(),
     vueDevTools(),
-    tailwindcss
   ],
   resolve: {
     alias: {
@@ -20,15 +20,3 @@ export default defineConfig({
 })
 
 
- module.exports = {
-   purge: [],
-   purge: ['./index.html', './src/**/*.{vue,js,ts,jsx,tsx}'],
-    darkMode: false, // or 'media' or 'class'
-    theme: {
-      extend: {},
-    },
-    variants: {
-      extend: {},
-    },
-    plugins: [],
-  }
