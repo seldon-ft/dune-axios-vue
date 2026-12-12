@@ -4,11 +4,12 @@
     --color-seldon : #12142A;
     --color-violet : #8f8cf8;
     --color-paper : #f6f6f3;
-    --font-display: 'Oswald';
+    --font-dune: 'Dune_font';
 }
 
 @font-face {
-  font-family: Dune_font;
+  font-family: 'Dune_font';
   font-style: normal;
-  src: url("@/static/fonts/Dune_Rise.ttf");
+  font-display: swap;
+  src: url("../fonts/Dune_Rise.ttf") format('truetype');
 }
