@@ -6,9 +6,12 @@ import { onMounted } from 'vue';
 import axios from "axios";
 
 
- // Proxied by Vite (see vite.config.js): avoids CORS and keeps the API key server-side.
+
+
+
+
  function fetch_aoi(){
-    axios.get('/api')
+    axios.get('/api/countries/v5/name', { params: { q: 'france' } })
     .then(response => {
         console.log(response.data)
     })
