@@ -2,12 +2,30 @@
 
 import Header from '@/components/Header.vue'
 import Footer from '@/components/Footer.vue'
+import { onMounted } from 'vue';
+import axios from "axios";
 
-import.meta.env.VITE_API_URL
 
-const james = import.meta.env.VITE_API_URL
+ // Proxied by Vite (see vite.config.js): avoids CORS and keeps the API key server-side.
+ function fetch_aoi(){
+    axios.get('/api')
+    .then(response => {
+        console.log(response.data)
+    })
+    .catch(error => {
+        console.error(error)
+    })
 
-console.log(james)
+
+ }
+
+
+onMounted(() => {
+    fetch_aoi()
+
+
+
+ })
 
 
 </script>
