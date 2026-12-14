@@ -5,22 +5,24 @@ import Footer from '@/components/Footer.vue'
 import { onMounted } from 'vue';
 import axios from "axios";
 
+console.log('Bearer ' + import.meta.env.VITE_API_KEY)
 
 
 
-
-
- function fetch_aoi(){
-    axios.get('/api/countries/v5/name', { params: { q: 'france' } })
+function fetch_aoi(){
+    axios.get('https://api.themoviedb.org/3/authentication', {
+        headers : {
+            accept : 'application/json',
+            Authorization : 'Bearer ' + import.meta.env.VITE_API_KEY
+        }
+    })
     .then(response => {
         console.log(response.data)
     })
     .catch(error => {
         console.error(error)
     })
-
-
- }
+}
 
 
 onMounted(() => {
