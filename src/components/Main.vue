@@ -6,8 +6,11 @@ import { ref, onMounted } from 'vue'
 import axios from "axios";
 
 
+
+
 let duneCollection = ref([])
-let dune_array = ref([])
+let dune_id = ref([])
+
 const api = import.meta.env.VITE_API_URL
 
 
@@ -25,10 +28,14 @@ function fetch_aoi(){
         duneCollection.value = response.data.results
 
         for (let i = 0; i < duneCollection.value.length; i++){
-            if (duneCollection.value[i].original_title.includes('Dune')){
-                dune_array.value.push(duneCollection.value[i])
+            if (duneCollection.value[i].id === 438631 || duneCollection.value[i].id === 1170608 || duneCollection.value[i].id === 693134 ){
+                dune_id.value.push(duneCollection.value[i])
+                
             }
+            
         }
+        let jack = dune_id.value.sort((a, b) => a.original_title.localeCompare(b.original_title))
+        console.log(jack)
 
     })
     .catch(error => {
@@ -62,7 +69,7 @@ onMounted(() => {
             <section class="collection section">
                 <div class="flex flex-row denis h-screen w-screen">
                     <ul>
-                        <li v-for="item in dune_array" :key="item.id">
+                        <li v-for="item in dune_id" :key="item.id">
                             {{ item.original_title }}
                         </li>
                         
