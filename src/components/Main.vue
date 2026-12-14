@@ -7,10 +7,13 @@ import axios from "axios";
 
 
 let duneCollection = ref([])
+let dune_array = ref([])
+const api = import.meta.env.VITE_API_URL
+
 
 
 function fetch_aoi(){
-    axios.get('https://api.themoviedb.org/3/search/collection?query=dune&include_adult=false&language=en-US&page=1', {
+    axios.get(api, {
         headers : {
             accept : 'application/json',
             Authorization : 'Bearer ' + import.meta.env.VITE_API_KEY
@@ -18,7 +21,14 @@ function fetch_aoi(){
     })
     .then(response => {
         console.log(response.data.results)
+
         duneCollection.value = response.data.results
+
+        for (let i = 0; i < duneCollection.value.length; i++){
+            if (duneCollection.value[i].original_title.includes('Dune')){
+                dune_array.value.push(duneCollection.value[i])
+            }
+        }
 
     })
     .catch(error => {
@@ -52,8 +62,8 @@ onMounted(() => {
             <section class="collection section">
                 <div class="flex flex-row denis h-screen w-screen">
                     <ul>
-                        <li v-for="item in duneCollection" :key="item.id">
-                            {{ item.name }}
+                        <li v-for="item in dune_array" :key="item.id">
+                            {{ item.original_title }}
                         </li>
                         
                     </ul>
