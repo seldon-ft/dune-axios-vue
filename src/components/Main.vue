@@ -10,7 +10,7 @@ console.log('Bearer ' + import.meta.env.VITE_API_KEY)
 
 
 function fetch_aoi(){
-    axios.get('https://api.themoviedb.org/3/authentication', {
+    axios.get('https://api.themoviedb.org/3/search/collection?query=dune&include_adult=false&language=en-US&page=1', {
         headers : {
             accept : 'application/json',
             Authorization : 'Bearer ' + import.meta.env.VITE_API_KEY
