@@ -69,7 +69,7 @@ onMounted(() => {
                 <div class="flex flex-row denis h-screen w-screen">
                     <ul>
                         <li v-for="item in dune_id" :key="item.id">
-                            {{ item.original_title }}
+                            <h4 class="text-2xl">{{ item.original_title }}</h4>
                         </li>
                         
                     </ul>
