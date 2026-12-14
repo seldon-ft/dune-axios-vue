@@ -34,9 +34,8 @@ function fetch_aoi(){
             }
             
         }
-        let jack = dune_id.value.sort((a, b) => a.original_title.localeCompare(b.original_title))
-        console.log(jack)
-
+        dune_id.value.sort((a, b) => new Date(a.release_date) - new Date(b.release_date))
+        console.log(dune_id.value)
     })
     .catch(error => {
         console.error(error)
