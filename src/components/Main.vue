@@ -35,6 +35,8 @@ function fetch_aoi(){
             
         }
         dune_id.value.sort((a, b) => new Date(a.release_date) - new Date(b.release_date))
+        
+        
         console.log(dune_id.value)
     })
     .catch(error => {
@@ -78,7 +80,7 @@ onMounted(() => {
                         class="w-full aspect-2/3 object-cover rounded-lg"
                     >
                                      <h4 class="text-sm font-dune pt-3">{{ item.original_title }}</h4>
-                                      <h4 class="text-sm font-dune">{{ item.release_date}}</h4>
+                                      <h4 class="text-sm font-dune">{{ new Date(item.release_date).getFullYear() }}</h4>
                                 </div>
 
                             </div>
