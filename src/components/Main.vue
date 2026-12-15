@@ -62,13 +62,13 @@ onMounted(() => {
             
 
             <section>
-                <div class="flex flex-col h-96 w-screen bg-seldon">
+                <div class="flex flex-col h-32 w-screen bg-seldon">
                     <h1 class="font-dune text-violet text-center font-medium pt-5">DUNE</h1>
                 </div>
             </section>
 
-            <section class="collection section">
-                <div class="flex denis h-screen w-screen justify-center">
+            <section class="collection section bg-seldon">
+                <div class="flex h-screen w-screen justify-center">
                     <ul class="grid grid-cols-3 gap-5 mt-5">
                         <li v-for="item in dune_id" :key="item.id">
                             <div class="">
@@ -79,8 +79,8 @@ onMounted(() => {
                         :alt="item.original_title"
                         class="w-full aspect-2/3 object-cover rounded-lg"
                     >
-                                     <h4 class="text-sm font-dune pt-3">{{ item.original_title }}</h4>
-                                      <h4 class="text-sm font-dune">{{ new Date(item.release_date).getFullYear() }}</h4>
+                                     <h4 class="text-sm font-dune pt-3 text-paper">{{ item.original_title }}</h4>
+                                      <h4 class="text-sm font-dune text-paper">{{ new Date(item.release_date).getFullYear() }}</h4>
                                 </div>
 
                             </div>
