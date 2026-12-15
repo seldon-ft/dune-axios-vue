@@ -66,8 +66,8 @@ onMounted(() => {
             </section>
 
             <section class="collection section">
-                <div class="denis h-screen w-screen">
-                    <ul class="grid grid-cols-3 gap-5">
+                <div class="flex denis h-screen w-screen justify-center">
+                    <ul class="grid grid-cols-3 gap-5 mt-5">
                         <li v-for="item in dune_id" :key="item.id">
                             <div class="">
                                 <div class="info-dune w-20">
