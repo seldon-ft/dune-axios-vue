@@ -67,10 +67,10 @@ onMounted(() => {
 
             <section class="collection section">
                 <div class="denis h-screen w-screen">
-                    <ul>
+                    <ul class="grid grid-cols-3 gap-5">
                         <li v-for="item in dune_id" :key="item.id">
-                            <div class="grid grid-cols-4 gap-5">
-                                <div class="info-dune">
+                            <div class="">
+                                <div class="info-dune w-20">
                                      <h4 class="text-2xl">{{ item.original_title }}</h4>
                                       <h4 class="text-2xl">{{ item.release_date}}</h4>
                                 </div>
