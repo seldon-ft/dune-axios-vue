@@ -66,10 +66,17 @@ onMounted(() => {
             </section>
 
             <section class="collection section">
-                <div class="flex flex-row denis h-screen w-screen">
+                <div class="denis h-screen w-screen">
                     <ul>
                         <li v-for="item in dune_id" :key="item.id">
-                            <h4 class="text-2xl">{{ item.original_title }}</h4>
+                            <div class="grid grid-cols-4 gap-5">
+                                <div class="info-dune">
+                                     <h4 class="text-2xl">{{ item.original_title }}</h4>
+                                      <h4 class="text-2xl">{{ item.release_date}}</h4>
+                                </div>
+
+                            </div>
+                           
                         </li>
                         
                     </ul>
