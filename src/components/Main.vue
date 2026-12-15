@@ -77,8 +77,8 @@ onMounted(() => {
                         :alt="item.original_title"
                         class="w-full aspect-2/3 object-cover rounded-lg"
                     >
-                                     <h4 class="text-2xl">{{ item.original_title }}</h4>
-                                      <h4 class="text-2xl">{{ item.release_date}}</h4>
+                                     <h4 class="text-sm font-dune pt-3">{{ item.original_title }}</h4>
+                                      <h4 class="text-sm font-dune">{{ item.release_date}}</h4>
                                 </div>
 
                             </div>
