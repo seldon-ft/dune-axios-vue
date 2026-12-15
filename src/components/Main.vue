@@ -60,7 +60,7 @@ onMounted(() => {
             
 
             <section>
-                <div class="flex flex-col h-screen w-screen bg-seldon">
+                <div class="flex flex-col h-96 w-screen bg-seldon">
                     <h1 class="font-dune text-violet text-center font-medium pt-5">DUNE</h1>
                 </div>
             </section>
