@@ -70,7 +70,13 @@ onMounted(() => {
                     <ul class="grid grid-cols-3 gap-5 mt-5">
                         <li v-for="item in dune_id" :key="item.id">
                             <div class="">
-                                <div class="info-dune w-20">
+                                <div class="info-dune w-64 text-center">
+                                    <img
+                        
+                        :src="`https://image.tmdb.org/t/p/w500${item.poster_path}`"
+                        :alt="item.original_title"
+                        class="w-full aspect-2/3 object-cover rounded-lg"
+                    >
                                      <h4 class="text-2xl">{{ item.original_title }}</h4>
                                       <h4 class="text-2xl">{{ item.release_date}}</h4>
                                 </div>
@@ -82,6 +88,8 @@ onMounted(() => {
                     </ul>
                 </div>
             </section>
+
+            
 
 
 
